@@ -1,0 +1,13 @@
+{
+  "name": "nucho-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --outfile=situs/app.js",
+    "dev": "esbuild src/main.js --bundle --outfile=situs/app.js --servedir=situs --serve=5247",
+    "mampat": "node alat/mampat.mjs"
+  },
+  "dependencies": { "three": "0.172.0" },
+  "devDependencies": { "esbuild": "0.28.1", "meshoptimizer": "0.18.1" }
+}

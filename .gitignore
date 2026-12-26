@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.log
+*.blend
+*.blend1
+blender/bake/
+blender/detail/
+blender/cek/
+blender/dunia-mentah.glb
+.env*
+.DS_Store

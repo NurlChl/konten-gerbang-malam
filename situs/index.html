@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nucho</title>
+<meta name="description" content="Gerbang bata, taman kamboja, dan meru di malam hari. Tempat fiktif, dibuat dengan Blender dan Three.js.">
+<meta name="theme-color" content="#071017"><link rel="icon" href="aset/ikon.svg">
+<link rel="preload" href="font/BricolageGrotesque-normal-300-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="dunia" aria-hidden="true"></canvas><div id="gelap" aria-hidden="true"></div>
+<div id="muat"><i></i></div>
+<header>
+  <a class="merek" href="#atas" aria-label="Nucho, ke atas"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M14.4 3v26H3v-3h2v-7h2.6v-6h2.6V8h2.2V3zM17.6 3v26H29v-3h-2v-7h-2.6v-6h-2.6V8h-2.2V3z"/></svg><span>Nucho</span></a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav"><a href="#gerbang">Gerbang</a><a href="#taman">Taman</a><a href="#meru">Meru</a><a href="#pulang">Pulang</a></nav>
+</header>
+<main>
+<section id="atas">
+  <div class="isi"><h1><span><b>Masuk lewat</b></span><span><b>gerbang bata.</b></span></h1></div>
+</section>
+<section id="gerbang">
+  <div class="isi"><h2 data-baris>Empat belas anak tangga.</h2><img class="potong" id="ilalang" src="aset/ilalang.webp" alt=""></div>
+</section>
+<section id="taman">
+  <div class="isi">
+    <div class="kartu besar"><img src="aset/kamboja-redup.webp" alt="Bunga kamboja di dahan, malam hari"><img class="terang" src="aset/kamboja-terang.webp" alt=""><span>Kamboja</span></div>
+    <div class="kartu"><img src="aset/lentera-redup.webp" alt="Lentera batu di samping tangga"><img class="terang" src="aset/lentera-terang.webp" alt=""><span>Lentera</span></div>
+    <div class="kartu"><img src="aset/kolam-redup.webp" alt="Bayangan meru di kolam"><img class="terang" src="aset/kolam-terang.webp" alt=""><span>Kolam</span></div>
+  </div>
+</section>
+<section id="meru">
+  <div class="isi"><h2 data-baris>Tujuh atap ijuk.</h2></div>
+</section>
+<section id="pulang">
+  <p class="tegak" aria-hidden="true">Pulang</p>
+  <div class="isi"><a class="tombol" href="#atas">Ulangi dari gerbang</a></div>
+  <img class="potong" id="ilalang2" src="aset/ilalang.webp" alt="">
+  <footer>Tempat fiktif. Blender dan Three.js.</footer>
+</section>
+</main>
+<script src="app.js"></script></body></html>
