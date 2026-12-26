@@ -1,6 +1,6 @@
-# Nucho
+# Gerbang Malam
 
-Website 3D malam hari: masuk lewat gerbang bata, menyusuri taman kamboja, sampai ke meru beratap tujuh. Tempatnya fiktif. Dunianya dimodelkan dengan Blender lewat Python, lalu ditampilkan dengan Three.js.
+Website 3D malam hari dengan huruf raksasa NUCHO: masuk lewat gerbang bata, menyusuri taman kamboja, sampai ke meru beratap tujuh. Tempatnya fiktif. Dunianya dimodelkan dengan Blender lewat Python, lalu ditampilkan dengan Three.js.
 
 ## Menjalankan
 
