@@ -2,6 +2,7 @@
   "name": "konten-gerbang-malam",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "esbuild src/main.js --bundle --minify --outfile=situs/app.js",

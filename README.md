@@ -40,3 +40,7 @@ Hasil bake di `blender/bake/` berupa gambar mentah. Ubah ke WebP dengan nama yan
 ## Font
 
 Bricolage Grotesque dan Hanken Grotesk, keduanya berlisensi SIL Open Font License 1.1.
+
+## Lisensi
+
+Kode dan aset buatan sendiri memakai lisensi MIT (lihat `LICENSE`). Font tetap memakai lisensi aslinya (OFL 1.1).
